@@ -178,7 +178,7 @@ Every sequence-based method below is a small trained head on a frozen PLM.
 | **TransBind** | ProtT5-XL | 3 Inception blocks → Linear 128→32→2 | Commun. Biol. 2025 | teacher |
 | **bindEmbed21** | ProtT5 | small CNN | Sci. Rep. 2021 | multi-ligand reference |
 | **CLAPE** | **ProtBert** | CNN + contrastive | 2023 | baseline |
-| **PDNAPred** | PLM (ProtT5/ESM) | CNN-GRU + focal loss | Anal. Biochem. 2025 | baseline |
+| **PDNAPred** | PLM (ProtT5/ESM) | CNN-GRU + focal loss | Int J Biol Macromol 2024 | baseline |
 | **PRIMED** | pre-trained PLMs | — | Front. AI 2026 | baseline |
 | **ULDNA** | ESM-2 + ProtTrans + ESM-MSA | LSTM-attention | Brief. Bioinform. 2024 | strong recent baseline |
 | **EquiPNAS** | ESM-2 + structure | equivariant GNN | 2024 | structure-based upper bound |
@@ -302,10 +302,12 @@ All in `src/models.py`. Common interface, so the comparison harness is uniform.
 │   ├── featurize.py           vocab + AAindex scales
 │   ├── models.py              every candidate, one interface
 │   ├── efficiency.py          params / FLOPs / latency / memory harness
-│   └── metrics.py             MCC, AUPR, threshold tuning, bootstrap CIs
+│   ├── metrics.py             MCC, AUPR, threshold tuning, bootstrap CIs
+│   └── baselines.py           the §3 published baselines, as heads
 ├── notebooks/
 │   ├── 00_sanity_check.ipynb  the 3 datasets load and count right; the 3 encoders run
 │   ├── 01_data_setup.ipynb    download, parse, verify counts, build splits
+│   ├── 02_baselines_pdna41.ipynb   the §3 baselines evaluated on PDNA-41
 │   ├── 02_model_comparison.ipynb   all models, all efficiency axes
 │   └── 03_distillation.ipynb  the knowledge distillation experiment
 ├── scripts/                   long-running jobs (corpus embed, sweeps)
