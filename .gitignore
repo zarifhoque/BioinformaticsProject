@@ -1,0 +1,11 @@
+# Datasets, encoder checkpoints and embeddings (README §6: data/ is gitignored)
+data/
+!data/README.md
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
