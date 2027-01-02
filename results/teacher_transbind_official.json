@@ -1,0 +1,78 @@
+{
+ "name": "teacher_transbind_official",
+ "weights": "E:\\Research\\Bio\\BioinformaticsProject\\data\\raw\\pdna\\residue_level_model.pth",
+ "params": 868386,
+ "test_at_0_5": {
+  "thr": 0.5,
+  "mcc": 0.4218218900239899,
+  "precision": 0.46131805157593125,
+  "recall": 0.43869209809264303,
+  "specificity": 0.9731830825190785,
+  "f1": 0.44972067039106145,
+  "aupr": 0.4089131879455347,
+  "auroc": 0.8814018170875255,
+  "tp": 322,
+  "tn": 13645,
+  "fp": 376,
+  "fn": 412,
+  "n": 14755,
+  "pos_rate": 0.049745848864791595
+ },
+ "test_ci_95": {
+  "mcc": [
+   0.423672522599126,
+   0.34250174710002224,
+   0.5065040146212627
+  ],
+  "aupr": [
+   0.41246315205898954,
+   0.3183837169902976,
+   0.5084177257559336
+  ],
+  "auroc": [
+   0.8822840545586308,
+   0.8545826800150019,
+   0.9055821292474863
+  ]
+ },
+ "clean_subset_ci_95": null,
+ "head_efficiency": {
+  "params": 868386,
+  "disk_mb": 3.527163,
+  "load_ms": 48.226899991277605,
+  "flops_per_residue": 1728640,
+  "flops_at_L355": 613667200,
+  "cpu_1thread": {
+   "100": {
+    "median_ms": 28.048000000126194,
+    "p95_ms": 29.48924499869463,
+    "mean_ms": 27.34200199978659
+   },
+   "355": {
+    "median_ms": 77.88894999976037,
+    "p95_ms": 82.8156499985198,
+    "mean_ms": 78.1583780006622
+   },
+   "500": {
+    "median_ms": 106.43549999804236,
+    "p95_ms": 112.35410499575664,
+    "mean_ms": 106.4112599985674
+   },
+   "1000": {
+    "median_ms": 202.7352000004612,
+    "p95_ms": 209.48653498999192,
+    "mean_ms": 201.89593200018862
+   }
+  }
+ },
+ "encoder_efficiency": null,
+ "env": {
+  "python": "3.11.0",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.4.6",
+  "torch": "2.16.0+cpu",
+  "cuda": false,
+  "gpu": null
+ },
+ "note": "official weights; PDNA-543 may have been used for the authors' training, only PDNA-41 is a valid test"
+}
